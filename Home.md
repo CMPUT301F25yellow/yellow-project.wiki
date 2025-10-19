@@ -2,8 +2,8 @@
 
 ***
 Members
-| Student Name | CCID      |
-| ------------ | --------- |
-|     | `student` |
+| Student Name | CCID      | Github username|
+| ------------ | --------- | -------------- |
+|  `student` | `kht` |
 | `<Add more>` | `<CCID>`  |
 
