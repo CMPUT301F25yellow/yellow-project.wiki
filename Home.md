@@ -1,7 +1,10 @@
 # Welcome to the yellow-project wiki!
 
 ***
-Members
+## Members
+
+***
+
 | Student Name | CCID      | Github username|
 | ------------ | --------- | -------------- |
 |  `student` | `kht` |
