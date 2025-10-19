@@ -3,8 +3,6 @@
 ***
 ## Members
 
-***
-
 | Student Name | CCID      | Github username|
 | ------------ | --------- | -------------- |
 |  `student` | `kht` |
@@ -12,5 +10,8 @@
 | `<Add more>` | `tabrez1`  |
 | `<Add more>` | `waylon1`  |
 | `<Add more>` | `wmthomas`  |
+
+***
+
 
 
