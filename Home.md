@@ -20,7 +20,7 @@
     - [Team Members](https://github.com/CMPUT301F25yellow/yellow-project/wiki)<br>
 2. Project Part 2<br>
     - [Product Backlog](https://github.com/orgs/CMPUT301F25yellow/projects/3)
-    - [Object-Oriented Analysis](url)
+    - [Object-Oriented Analysis](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Object%E2%80%90Oriented-Analysis)
     - [UI Mockups](url)
     - [Storyboard Sequence](url)
 3. Project Part 3<br>
