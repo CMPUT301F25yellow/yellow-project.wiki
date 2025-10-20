@@ -9,8 +9,6 @@
 
 ### Group Contributions
 
-***
-
 * Waylon
   * Updated User Stories according to project manager feedback
 
