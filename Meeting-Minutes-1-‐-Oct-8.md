@@ -1,6 +1,5 @@
 ### Meeting Overview
 
-***
 
 * Met our team
 * Met project manager
@@ -8,7 +7,6 @@
 
 ### Group Contributions
 
-***
 
 * Waylon 
   * Created User Stories: US 01.01.01 to 01.02.04, 02.01.01 to 02.04.02
