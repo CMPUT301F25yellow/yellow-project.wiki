@@ -17,7 +17,7 @@
 ***
 ## Project Milestones
 1. Project Part 1<br>
-..- [Team Members](https://github.com/CMPUT301F25yellow/yellow-project/wiki)<br>
+    - [Team Members](https://github.com/CMPUT301F25yellow/yellow-project/wiki)<br>
 2. Project Part 2
 ***
 
