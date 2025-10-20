@@ -14,7 +14,7 @@
 
 ## Meetings
 * Meeting Minutes<br>
-    - [Meeting 1](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-1-%E2%80%90-Oct-8/_edit)
+    - [Meeting 1](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-1-%E2%80%90-Oct-8)
 
 
 ## Project Milestones
