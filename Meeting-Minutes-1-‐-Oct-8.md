@@ -11,7 +11,7 @@
 ***
 
 * Waylon 
->* Created User Stories: US 01.01.01 to 01.02.04, 02.01.01 to 02.04.02
+>** Created User Stories: US 01.01.01 to 01.02.04, 02.01.01 to 02.04.02
 >* Drafting UI mockups
 
 * Will
