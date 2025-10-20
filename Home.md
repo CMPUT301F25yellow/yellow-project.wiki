@@ -12,6 +12,15 @@
 | `Will Thomas` | `wmthomas`  | `Wthomas403`|
 
 ***
+## Meetings
+
+***
+## Project Milestones
+1. Project Part 1
+[Team Members](https://github.com/CMPUT301F25yellow/yellow-project/wiki)
+***
+
+
 
 
 
