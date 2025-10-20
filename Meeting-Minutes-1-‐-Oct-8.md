@@ -19,14 +19,14 @@
   * Drafting UI mockups 
 
 * Tabrez
->* Created User Stories: US 01.05.04 to 01.07.01, 03.01.01 to 03.08.01
->* Drafting UI mockups
+  * Created User Stories: US 01.05.04 to 01.07.01, 03.01.01 to 03.08.01
+  * Drafting UI mockups
 
 * Kien
->* Drafting UI mockups 
+  * Drafting UI mockups 
 
 * Marcus
->* Drafting CRC cards
+  * Drafting CRC cards
 
 * Kartik
->* Was not assigned to group yet
+  * Was not assigned to group yet
