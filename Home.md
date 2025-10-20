@@ -9,7 +9,7 @@
 | `<Add more>` | `mdlau`  | `mdlau7`|
 | `Tabrez Anwar` | `tabrez1`  | `Zatsii`|
 | `Waylon Wang` | `waylon1`  | `WaylonWang17`|
-| `<Add more>` | `wmthomas`  | `Wthomas403`|
+| `<Will Thomas>` | `wmthomas`  | `Wthomas403`|
 
 ***
 
