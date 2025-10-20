@@ -18,7 +18,13 @@
 ## Project Milestones
 1. Project Part 1<br>
     - [Team Members](https://github.com/CMPUT301F25yellow/yellow-project/wiki)<br>
-2. Project Part 2
+2. Project Part 2<br>
+    - [Product Backlog](url)
+    - [Object-Oriented Analysis](url
+    - [UI Mockups](url)
+    - [Storyboard Sequence](url)
+3. Project Part 3<br>
+4. Project Part 4<br>
 ***
 
 
