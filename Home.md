@@ -5,11 +5,11 @@
 
 | Student Name | CCID      | Github username|
 | ------------ | --------- | -------------- |
-|  `student` | `kht` |
-| `<Add more>` | `mdlau`  |
-| `<Add more>` | `tabrez1`  |
-| `<Add more>` | `waylon1`  |
-| `<Add more>` | `wmthomas`  |
+|  `student` | `kht` | `TranKien-n`|
+| `<Add more>` | `mdlau`  | `mdlau7`|
+| `Tabrez Anwar` | `tabrez1`  | `Zatsii`|
+| `Waylon Wang` | `waylon1`  | `WaylonWang17`|
+| `<Add more>` | `wmthomas`  | `Wthomas403`|
 
 ***
 
