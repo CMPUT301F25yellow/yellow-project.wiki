@@ -1,10 +1,18 @@
-### Meeting Overview
+## Attendance
+- [x] Marcus
+- [x] Kien  
+- [x] Tabrez
+- [x] Waylon
+- [x] Will
+- [ ] Kartik (was not assigned to group yet)
+
+## Meeting Overview
 
 * Met our team
 * Met project manager
 * Project Manager explained Project Part 2 requirements and expectations
 
-### Group Contributions
+## Group Contributions
 
 
 * Waylon 
