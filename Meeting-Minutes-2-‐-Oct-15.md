@@ -1,5 +1,3 @@
-# Meeting Overview
-
 ## Attendance
 - [x] Marcus
 - [x] Kien  
@@ -7,6 +5,9 @@
 - [x] Waylon
 - [x] Will
 - [x] Kartik
+
+## Meeting Overview
+  * Clarification on UI Mockups, Storyboard, Project Board and CRC by the Project Manager.
 
 ## Feedback from Project Manager
   * Rework User Stories (summary, acceptance criteria, risk-level and story points)
