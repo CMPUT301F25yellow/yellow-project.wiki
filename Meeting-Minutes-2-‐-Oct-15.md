@@ -11,12 +11,12 @@
 
 * Waylon
   * Updated User Stories according to project manager feedback
-  *Added acceptance criteria for "users" user stories
+  * Added acceptance criteria for "users" user stories
   * Labelled halfway checkpoints
 
 * Will
   * Updated User Stories according to project manager feedback
-  *Added acceptance criteria for "organizers" and "admins" user stories
+  * Added acceptance criteria for "organizers" and "admins" user stories
   * Labelled halfway checkpoints
 
 * Tabrez
