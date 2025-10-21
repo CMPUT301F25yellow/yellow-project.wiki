@@ -11,10 +11,12 @@
 
 * Waylon
   * Updated User Stories according to project manager feedback
+    *Added acceptance criteria
   * Labelled halfway checkpoints
 
 * Will
   * Updated User Stories according to project manager feedback
+    *Added acceptance criteria
   * Labelled halfway checkpoints
 
 * Tabrez
