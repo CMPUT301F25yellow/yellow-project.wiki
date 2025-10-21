@@ -11,9 +11,11 @@
 
 * Waylon
   * Updated User Stories according to project manager feedback
+  * Labelled halfway checkpoints
 
 * Will
   * Updated User Stories according to project manager feedback
+  * Labelled halfway checkpoints
 
 * Tabrez
   * Finished UI mock-up and Storyboard
