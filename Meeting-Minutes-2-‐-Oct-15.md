@@ -20,10 +20,12 @@
   * Labelled halfway checkpoints
 
 * Tabrez
-  * Finished UI mock-up and Storyboard
+  * Finished UI mock-up for "Entrant" and "Admin"
+  * Created Storyboard Sequence for "Entrant" and "Admin"
 
 * Kien
-  * Finished UI mock-ups and Storyboard Sequence for "Organizers"
+  * Finished UI mock-ups for "Organizers"
+  * Created Storyboard Sequence for "Organizers"
 
 * Marcus
   * Finished CRC cards
