@@ -18,7 +18,10 @@
 
 * Will
   * Created User Stories: US 01.04.01 to 01.05.03, 02.05.01 to 02.07.03
-  * Drafting UI mockups 
+  * Drafting UI mockups
+  * Drafted:
+       - Login screen
+       - Organizer dashboard
 
 * Tabrez
   * Created User Stories: US 01.05.04 to 01.07.01, 03.01.01 to 03.08.01
