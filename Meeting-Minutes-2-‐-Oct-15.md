@@ -23,7 +23,7 @@
   * Finished UI mock-up and Storyboard
 
 * Kien
-  * Finished UI mock-up and Storyboard
+  * Finished UI mock-ups and Storyboard Sequence for "Organizers"
 
 * Marcus
   * Finished CRC cards
