@@ -16,10 +16,10 @@
   * Updated User Stories according to project manager feedback
 
 * Tabrez
-  * Finished UI mock-up
+  * Finished UI mock-up and Storyboard
 
 * Kien
-  * Finished UI mock-up
+  * Finished UI mock-up and Storyboard
 
 * Marcus
   * Finished CRC cards
