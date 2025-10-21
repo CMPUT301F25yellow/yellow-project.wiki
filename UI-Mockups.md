@@ -1,1 +1,1 @@
-.
+![alt](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/UI/Storyboard%20Sequence.png)
