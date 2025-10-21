@@ -1,13 +1,19 @@
-### Meeting Overview
+# Meeting Overview
 
-***
+## Attendance
+- [x] Marcus
+- [x] Kien  
+- [x] Tabrez
+- [x] Waylon
+- [x] Will
+- [x] Kartik
 
-* Feedback from Project Manager
+## Feedback from Project Manager
   * Rework User Stories (summary, acceptance criteria, risk-level and story points)
   * Think about the relationship between User, Organizer, and Admin
 
 
-### Group Contributions
+## Group Contributions
 
 * Waylon
   * Updated User Stories according to project manager feedback
