@@ -42,7 +42,12 @@
        - Admin Dashboard
 
 * Kien
-  * Drafting UI mockups 
+  * Drafting UI mockups.
+  * Drafted:
+       - Create New Event page
+       - Entrants Management page
+       - List of types of Entrants
+       - Entrant Notifications
 
 * Marcus
   * Drafting CRC cards
