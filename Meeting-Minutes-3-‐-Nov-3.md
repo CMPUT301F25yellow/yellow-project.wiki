@@ -7,32 +7,27 @@
 - [x] Kartik
 
 ## Feedback from Project Manager
-  * Rework User Stories (summary, acceptance criteria, risk-level and story points)
-  * Think about the relationship between User, Organizer, and Admin
+  *
 
 
 ## Group Contributions
 
 * Waylon
-  * Updated User Stories according to project manager feedback
-  * Added acceptance criteria for "users" user stories
-  * Labelled halfway checkpoints
+  *Addressed Feedback from Project Manager 
+  *Set up DB (US 02.01.01 sub-issue)
+  *Frontend Home page + Nav bar (US 01.01.03 and sub-issue)
+  *Split work for team
 
 * Will
-  * Updated User Stories according to project manager feedback
-  * Added acceptance criteria for "organizers" and "admins" user stories
-  * Labelled halfway checkpoints
+
 
 * Tabrez
-  * Finished UI mock-up for "Entrant" and "Admin"
-  * Created Storyboard Sequence for "Entrant" and "Admin"
+  *Addressed Feedback from Project Manager 
+
 
 * Kien
-  * Finished UI mock-ups for "Organizers"
-  * Created Storyboard Sequence for "Organizers"
 
 * Marcus
-  * Finished CRC cards
 
 * Kartik
 
