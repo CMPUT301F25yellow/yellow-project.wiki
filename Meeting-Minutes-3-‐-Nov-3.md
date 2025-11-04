@@ -1,33 +1,38 @@
-Attendance
- Marcus
- Kien
- Tabrez
- Waylon
- Will
- Kartik
-Feedback from Project Manager
-Rework User Stories (summary, acceptance criteria, risk-level and story points)
-Think about the relationship between User, Organizer, and Admin
-Group Contributions
-Waylon
+## Attendance
+- [x] Marcus
+- [x] Kien  
+- [x] Tabrez
+- [x] Waylon
+- [x] Will
+- [x] Kartik
 
-Updated User Stories according to project manager feedback
-Added acceptance criteria for "users" user stories
-Labelled halfway checkpoints
-Will
+## Feedback from Project Manager
+  * Rework User Stories (summary, acceptance criteria, risk-level and story points)
+  * Think about the relationship between User, Organizer, and Admin
 
-Updated User Stories according to project manager feedback
-Added acceptance criteria for "organizers" and "admins" user stories
-Labelled halfway checkpoints
-Tabrez
 
-Finished UI mock-up for "Entrant" and "Admin"
-Created Storyboard Sequence for "Entrant" and "Admin"
-Kien
+## Group Contributions
 
-Finished UI mock-ups for "Organizers"
-Created Storyboard Sequence for "Organizers"
-Marcus
+* Waylon
+  * Updated User Stories according to project manager feedback
+  * Added acceptance criteria for "users" user stories
+  * Labelled halfway checkpoints
 
-Finished CRC cards
-Kartik
+* Will
+  * Updated User Stories according to project manager feedback
+  * Added acceptance criteria for "organizers" and "admins" user stories
+  * Labelled halfway checkpoints
+
+* Tabrez
+  * Finished UI mock-up for "Entrant" and "Admin"
+  * Created Storyboard Sequence for "Entrant" and "Admin"
+
+* Kien
+  * Finished UI mock-ups for "Organizers"
+  * Created Storyboard Sequence for "Organizers"
+
+* Marcus
+  * Finished CRC cards
+
+* Kartik
+
