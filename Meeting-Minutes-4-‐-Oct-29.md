@@ -20,7 +20,7 @@
 
 * Tabrez
     - Addressed feedback from TA (UI Mockups and Story board Sequence)
-    - Pushed the android studio project to Main
+    - Initialized an empty Android project and pushed it to main
 
 
 * Kien
