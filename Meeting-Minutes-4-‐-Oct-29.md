@@ -1,6 +1,6 @@
 ## Attendance
 - [x] Marcus
-- [x] Kien  
+- [ ] Kien  
 - [X] Tabrez
 - [x] Waylon
 - [x] Will
