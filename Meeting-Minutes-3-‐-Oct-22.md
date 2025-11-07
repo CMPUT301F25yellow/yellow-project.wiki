@@ -7,7 +7,7 @@
 - [ ] Kartik 
 
 ## Meeting Overview
-
+ - Clarification on no login/sign up page. Must be identified by the device.
 
 ## Group Contributions
 
