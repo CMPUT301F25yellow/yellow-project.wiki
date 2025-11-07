@@ -6,9 +6,9 @@
 - [x] Will
 - [x] Kartik
 
-## Feedback from Project Manager
-  *
-
+## Meeting Overview
+- Work Split among the team members
+- Addressing TA feedback
 
 ## Group Contributions
 
