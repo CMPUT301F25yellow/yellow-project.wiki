@@ -20,11 +20,11 @@
 
 * Tabrez
     - Addressed feedback from TA (UI Mockups and Story board Sequence)
-
+    - Pushed the android studio project to Main
 
 
 * Kien
-
+     - Addressed feedback from TA (UI Mockups and Story board Sequence)
 
 * Marcus
 
