@@ -30,6 +30,7 @@
   * Completed US 01.02.01, 01.02.02, 01.02.04 and 01.07.01
   * Wrote xml for the navigation bar fragments (History and QR Scan) 
   * Helped with the navigation bar flow. 
+  * Helped with the home page
   * Added the notification fragment and the profile fragment, and completely implemented the functions of profile fragment
   * Assigned US 03.01.01, 03.02.01, US 03.04.01 and US 03.05.01 to myself.
   
