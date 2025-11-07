@@ -19,6 +19,8 @@
 
 
 * Tabrez
+    - Addressed feedback from TA (UI Mockups and Story board Sequence)
+
 
 
 * Kien
