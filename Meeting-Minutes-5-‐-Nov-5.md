@@ -27,7 +27,7 @@
   * 
 
 * Tabrez
-  * Completed US 01.02.01, 01.02.02, 01.02.04 and 01.07.01
+  * Implemented US 01.02.01, 01.02.02, 01.02.04 and 01.07.01
   * Wrote xml for the navigation bar fragments (History and QR Scan) 
   * Helped with the navigation bar flow. 
   * Helped with the home page
