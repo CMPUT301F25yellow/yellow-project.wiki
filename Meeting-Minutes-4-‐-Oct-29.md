@@ -13,6 +13,7 @@
 
 
 * Waylon 
+  * Addressed Feedback from Project Manager (User stories)
 
 
 * Will
