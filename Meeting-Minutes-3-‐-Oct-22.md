@@ -19,7 +19,7 @@
 
 
 * Tabrez
-
+  * Absent, Reason: Had 3 midterms that week.
 
 * Kien
 
