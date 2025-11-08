@@ -6,8 +6,8 @@
 - [x] Will
 - [x] Kartik
 
-## Feedback from Project Manager
-  *
+## Meeting Overview
+  * Showed TA the features that had been implemented on the app
 
 
 ## Group Contributions
