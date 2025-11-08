@@ -7,7 +7,7 @@
 - [ ] Kartik 
 
 ## Meeting Overview
-
+ * Address TA Feedback from Project Part 2
 
 ## Group Contributions
 
