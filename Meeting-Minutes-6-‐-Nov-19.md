@@ -8,7 +8,7 @@
 
 ## Meeting Overview
   *  App demo to the TA
-
+  *  Discussed work split for project part 4
 
 ## Group Contributions
 
