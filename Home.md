@@ -21,6 +21,7 @@
     - [Meeting 3](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-3-%E2%80%90-Oct-22)
     - [Meeting 4](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-4-%E2%80%90-Oct-29)
     - [Meeting 5](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-5-%E2%80%90-Nov-5)
+    - [Meeting 6](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Meeting-Minutes-6-%E2%80%90-Nov-19)
 
 * Meetings outside lab<br>
     - [Discord Call Meeting](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Discord-Meeting-Minutes--%E2%80%90-Nov-3)
