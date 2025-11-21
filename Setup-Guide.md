@@ -37,8 +37,11 @@ Before you begin, ensure you have the following installed on your system:
     * An Android Virtual Device (AVD) configured in Android Studio.
 
 ## Installation
-1. Clone the repo
-> 
+1.Clone the repo:
+```bash
+https://github.com/CMPUT301F25yellow/yellow-project.git
+```
+
 2. Open Project in Android Studio
 
     * Launch Android Studio
