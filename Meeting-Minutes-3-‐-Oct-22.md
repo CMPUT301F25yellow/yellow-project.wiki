@@ -13,7 +13,8 @@
 
 
 * Waylon 
-
+ * Distributed user stories and noted down important features to tackle first
+ * Started with setting up firebase db
 
 * Will
 
