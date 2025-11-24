@@ -19,7 +19,8 @@
   * 
 
 * Tabrez
-  * Assigned US 03.03.01, US 03.06.01, US 01.02.03, US 03.08.01
+  * Assigned US 03.03.01, US 03.06.01, US 01.02.03, US 03.08.01, US 01.05.05
+  * Unit Test cases for profile fragment, History fragment and the entire Admin User Stories.
   
 * Kien
   * 
