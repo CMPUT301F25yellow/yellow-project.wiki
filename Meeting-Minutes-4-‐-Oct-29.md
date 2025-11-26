@@ -17,6 +17,7 @@
 
 
 * Will
+  * Addressed feedback from TA by updating User Stories
 
 
 * Tabrez
