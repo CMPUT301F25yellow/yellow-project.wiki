@@ -28,7 +28,7 @@
      - Addressed feedback from TA (UI Mockups and Story board Sequence)
 
 * Marcus
-
+* Addressed feedback from Project Manager (CRC Cards)
 
 * Kartik
 
