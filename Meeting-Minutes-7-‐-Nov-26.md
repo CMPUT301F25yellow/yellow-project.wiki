@@ -7,7 +7,7 @@
 - [ ] Kartik
 
 ## Meeting Overview
-  *  
+  *  Showed TA the latest version of the app
 
 ## Group Contributions
 
@@ -18,7 +18,8 @@
   * 
 
 * Tabrez
-  * 
+  * Completed previously assigned work
+  * Assigned: Espresso test cases for Event History Fragment, Profile Fragment
   
 * Kien
   * 
