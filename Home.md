@@ -38,7 +38,9 @@
 3. Project Part 3<br>
     - [UML](https://github.com/CMPUT301F25yellow/yellow-project/wiki/UML)
 4. Project Part 4<br>
-***
+    - [Final UML](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/uml/YellowProjectUMLFinal.drawio.png)
+    - [Final CRC](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/crc/YellowProjectCRCFinal.drawio.png)
+
 
 
 
