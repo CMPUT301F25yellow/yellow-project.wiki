@@ -18,7 +18,9 @@
   * Helped others close out their user stories
 
 * Will
-  * 
+  * Completed assigned User Stories
+  * Testing ManageEntrants logic
+  * Adding documentation to written code
 
 * Tabrez
   * Completed previously assigned work
