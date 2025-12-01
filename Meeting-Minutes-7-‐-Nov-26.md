@@ -28,7 +28,7 @@
   * 
 
 * Marcus
-  * 
+  * Finished assigned user stories
 
 
 ## FEEDBACK:
