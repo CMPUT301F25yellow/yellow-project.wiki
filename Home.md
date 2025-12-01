@@ -36,7 +36,7 @@
     - [UI Mockups](https://github.com/CMPUT301F25yellow/yellow-project/wiki/UI-Mockups)
     - [Storyboard Sequence](https://github.com/CMPUT301F25yellow/yellow-project/wiki/Storyboard-Sequence)
 3. Project Part 3<br>
-    - [UML](https://github.com/CMPUT301F25yellow/yellow-project/wiki/UML)
+    - [UML](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/uml/UML.drawio.png)
 4. Project Part 4<br>
     - [Final UML](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/uml/YellowProjectUMLFinal.drawio.png)
     - [Final CRC](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/crc/YellowProjectCRCFinal.drawio.png)
