@@ -13,7 +13,7 @@
 ## Group Contributions
 
 * Waylon
-  * Assigned US 01.01.04, US 01.04.01, US 01.04.03, US 01.05.02, US 01.05.03, US 02.05.01, US 02.06.02, US 02.06.03, US 02.06.05, US 02.07.01, US 02.07.02, US 02.07.03
+  * Assigned and completed US 01.01.04, US 01.04.01, US 01.04.03, US 01.05.02, US 01.05.03, US 02.05.01, US 02.06.02, US 02.06.03, US 02.06.05, US 02.07.01, US 02.07.02, US 02.07.03
 
 * Will
   * 
