@@ -40,6 +40,7 @@
 4. Project Part 4<br>
     - [Final UML](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/uml/YellowProjectUMLFinal.drawio.png)
     - [Final CRC](https://github.com/CMPUT301F25yellow/yellow-project/blob/main/doc/crc/YellowProjectCRCFinal.drawio.png)
+    - [Demo Video](https://drive.google.com/file/d/1csE7vF9wQXY3BXnUrFXGnu9Hox5KI3Tp/view?usp=drive_link)
 
 
 
