@@ -33,3 +33,8 @@
 
 * Kartik
 
+## FEEDBACK:
+  * Identified and fixed extra user story
+  * Fixed CRC cards
+  * Added sub-issues
+  * Recorded who is working on which user stories
