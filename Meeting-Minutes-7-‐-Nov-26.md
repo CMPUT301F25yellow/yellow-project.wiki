@@ -12,7 +12,10 @@
 ## Group Contributions
 
 * Waylon
-  * 
+  * Tests for Waitingroom, enrolledfragment, cancelledfragment, and selectedfragment
+  * Fixed bugs: maxentrants logic not working, maxparticipants logic not working, app crashes after enrolling, and a few others
+  * Tried implementing push notifs -> failed
+  * Helped others close out their user stories
 
 * Will
   * 
