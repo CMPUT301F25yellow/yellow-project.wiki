@@ -30,7 +30,6 @@
 * Marcus
   * 
 
-* Kartik
 
 ## FEEDBACK:
   * Updated UML
